@@ -1,0 +1,9 @@
+relation_type,filename,count,percentage
+Association,Association.csv,635,54.600171969045576
+Positive_Correlation,Positive_Correlation.csv,325,27.94496990541703
+Negative_Correlation,Negative_Correlation.csv,171,14.70335339638865
+Cotreatment,Cotreatment.csv,14,1.2037833190025795
+Bind,Bind.csv,9,0.7738607050730868
+Comparison,Comparison.csv,6,0.5159071367153912
+Drug_Interaction,Drug_Interaction.csv,2,0.17196904557179707
+Conversion,Conversion.csv,1,0.08598452278589853
